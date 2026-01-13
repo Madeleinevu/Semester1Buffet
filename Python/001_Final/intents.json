@@ -1,0 +1,123 @@
+{
+    "intents":[
+        {
+            "tag": "greeting",
+            "patterns": ["hello", "how are you", "hi", "whats up", "hola", "good morning", "good afternoon", "good night", "ello", "Cháo", "yo", "bro", "hey"],
+            "responses": ["hi hi how are youu", "hola como estáss", "buenos dias como estáss", "hi hi how has your day beenn", "hi cutie how you've beenn"]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": ["bye", "goodbye", "byee", "cya", "see you later"],
+            "responses": ["bye byee", "have funn", "adioss", "hasta luegoo", "baii :D", "see ya laterr", "baii", "aww bye byee"]
+        },
+        {
+            "tag": "help",
+            "patterns": ["help me with", "i need help with", "help", "i don't understand", "help me understand", "yo no entiendo"],
+            "responses": ["what do you need help withh?", "how can I help youu? :D", "how can I be of assistancee?","¿cómo puedo ayudarr?","¿qué es lo que no entiendess?"] 
+        },
+        {
+            "tag": "eyeliner",
+            "patterns":["how do I do eyeliner", "how to start eyeliner", "I don't understand how to do eyeliner", "how do you apply eyeliner smoothly", "how do you do eyeliner"],
+            "responses": ["start with small strokes instead of one long linee :D", "Rest your elbow on a table to keep your hand steadyy", "begin with a thin line and build it thicker if needed", "apply eyeliner as close to the lash line as possible", "practice using a pencil liner before switching to liquidd"]
+        },
+        {
+            "tag": "eyeshadow",
+            "patterns": ["how do I do eyeshadow", "how to start eyeshadow", "I don't understand how to do eyeliner", "how do you blend eyeshadow properly", "how do you do eyeshadow", "how do you start with eyeshadow"],
+            "responses": ["use a clean blending brushh", "blend in circular motionss", "start with light pressuree :D", "use darker colors on the outside and lighter colors on the inside of your eyee"]
+        },
+        {
+            "tag": "foundation",
+            "patterns": ["how do you apply foundation", "how to do foundation", "how do I do foundation"],
+            "responses": ["start with clean skin and blend evenlyy", "use a sponge or brush for smooth coveragee :D", "apply in light layers instead of one thick layerr"]
+        },
+        {
+            "tag": "foundation-shade",
+            "patterns": ["how do I find my foundation shade", "how do I know my foundation shade", "how do you choose the right foundation shade", "how do you find your foundation shade"],
+            "responses": ["make sure u match it to your neckk", "u should test the shades in natural lightt :D", "make sure to pick a shade that blends in with your skinn"]
+        },
+        {
+            "tag": "mascara",
+            "patterns": ["how do you do mascara", "how to apply mascara","how to do mascara without clumping", "how to do mascara", "how do you do mascara without clumping"],
+            "responses": ["u have to wipe excess product off the mascara wandd", "make sure apply in thin layer of mascaraa :D", "you should use a clean spoolie to seperate the lashess"]
+        },
+        {
+            "tag": "lasting makeup",
+            "patterns": ["how do I make my mascara last longerr", "how to make my makeup last longerr", "how do you make makeup last longer"],
+            "responses": ["start with primerr", "use primerr", "make sure to set with makeup/setting powderr", "use setting sprayy :D", "you finish ur base with setting sprayy"]
+        },
+        {
+            "tag": "dark circles",
+            "patterns": ["how do I hide dark circles", "how to cover dark circles", "how to hide dark circles", "how do I cover dark circles", "how do you cover dark circles"],
+            "responses": ["you should use a color correcter firstt", "you should use a color correcter then a concealer over itt :D", "you should use a color correcterr", "make sure to apply concealer in thin layers", "u should gently blend without rubbing"]
+        },
+        {
+            "tag": "lipstick",
+            "patterns": ["how do I make my lipstick last longer", "how to make my lipstick last longer", "how do you make your makeup last longer"],
+            "responses": ["make sure to use lipliner before lipstickk", "you should line your lips before applyingg :D", "u should blot your lips and reapply", "use a long-wear formulaa"]
+        },
+        {
+            "tag": "make up mistakes",
+            "patterns": ["how do you fix makeup mistakes", "how to fix messed up makeup", "how to fix makeup mistake", "hpw to hide makeup misstake"],
+            "responses": ["you should use a cotton swab with a makeup removerr", "u should blend the edges gentlyy :D", "u should try covering ur makeup mistakes with a bit of concealerr", "maybe makeup removerr"]
+        },
+        {
+            "tag": "natural makeup",
+            "patterns": ["how do I do natural makeup", "how to make my makeup look natural", "how do you make your makeup look natural", "how do I make my makeup look natural"],
+            "responses": ["use lightweight products", "stick to neutral colors :D", "u should blend well and avoid heavy layerss", "try using bb cream/skin tintt" ]
+        },
+        {
+            "tag": "makeup brush cleaning",
+            "patterns": ["how do you clean makeup brushes", "what do you use to clean makeup brushes", "how to clean makeup brushes"],
+            "responses": ["make sure to wash them with gentle soapp", "rinse them throughly and air dry", "make sure u clean them regularyly to avoid build upp"]
+        },
+        {
+            "tag": "cakey-makeup",
+            "patterns": ["how do you prevent cakey makeup", "how to prevent cakey makeup", "how to fix cakey makeup"],
+            "responses": ["u should mosturize before applying makeup :D", "maybe use less product", "mmake sure ur blending thoroughlyy"]
+        },
+        {
+            "tag": "eyebrow shape",
+            "patterns": ["how do you shape eyebrows naturally", "how to shape brows naturally", "how do you shape brows naturally", "how to shape eyebrows naturally", "how do I shape my brows naturally", "how do I shape my eyebrows naturally"],
+            "responses": ["follow your natural brow shapee", "use shortt, light strokess", "blend with a spooliee", "use the tiktok filter to find ur brow shapee"]
+        },
+        {
+            "tag": "blush",
+            "patterns": ["how do you apply blush correctly", "how to apply blush correcly", "how do u do blush", "how do you do blush", "how do I do blush", "how to do blush for beginners", "I don't understand blush"],
+            "responses": ["smile and apply to the apples of the cheekss", "u should blendd :D", "use a light hand"]
+        },
+        {
+            "tag": "makeup-remover",
+            "patterns": ["how do I remove makeup properly", "how do you remove makeup properly", "how to remove makeup properly"],
+            "responses": ["use a gentle makeup remover :D", "cleanse your face afterwardss", "avoid harsh sccrubbingg"]
+        },
+        {
+            "tag": "contour",
+            "patterns": ["how do I contour my face", "how do you do contour", "how do u do contour", "how to contour for beginners", "I don't understand contour"],
+            "responses": ["use a shade slighty darker than your skin tonee :D", "blend well so there is no harsh lines", "apply contour under cheekbones, jawlinesm and temples", "start lightly and build it up slowlyy"]
+        },
+        {
+            "tag": "highlighter",
+            "patterns": ["how do you apply highlighter", "how to use highlighter", "how do I do highlight", "where do you put highlighter"],
+            "responses": ["apply to the high points of your facee :D", "use it on cheekbones, nose and cupid's bow", "use a light hand so it doesn't look took shinyy", "blend it out for a natural gloww"]
+        },
+        {
+            "tag": "primer",
+            "patterns": ["how does primer do", "how do you use primer", "how do u use primer", "do I need primer", "how to apply primer" ],
+            "responses": ["primer helps makeup last longerr :D", "apply a small amount before foundation", "it smooths out your skin texturee", "let it sit for a minute before makeup"]
+        },
+        {
+             "tag": "false lashes",
+             "patterns": ["how do you put on fake lashes", "how to apply false lashes", "how do I use fake lashes", "fake lashes are hard"],
+             "responses": ["trim the lashes to fit your eye firstt :D", "wait for the glue to get tackyy", "place them close to your lash linee", "press gently and let them dry"]
+        },
+        {
+            "tag": "setting powder",
+            "patterns": ["how do I use setting powder", "how to apply setting powder", "do I need setting powder", "how do you set your makeup"],
+            "responses": ["use a light amount so it doesn’t look cakeyy :D", "press it into the skin instead of swiping", "focus on oily areas like the t-zonee","use a fluffy brush or sponge"]
+
+    
+            
+        }
+        
+    ]   
+}
